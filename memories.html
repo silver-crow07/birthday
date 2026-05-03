@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Memories 💖</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="memories.css">
+</head>
+<body>
+
+  <div class="bg-overlay" style="background-image: url('images/magical_bg.png');"></div>
+
+  <div class="memories-container">
+    <h1 class="top-text">Moments that mean everything...</h1>
+
+    <div class="polaroid-gallery">
+      <div class="polaroid" style="--rotation: -5deg">
+        <img src="images/1mem.jpeg" alt="Memory 1">
+        <div class="caption">You ❤️</div>
+      </div>
+      <div class="polaroid" style="--rotation: 3deg">
+        <img src="images/memory1.png" alt="Memory 2">
+        <div class="caption">The Magic ✨</div>
+      </div>
+      <div class="polaroid" style="--rotation: -2deg">
+        <img src="images/2mem.jpeg" alt="Memory 3">
+        <div class="caption">Forever 🌟</div>
+      </div>
+    </div>
+
+    <h2 class="bottom-text">Every second with you is a gift.</h2>
+
+    <button class="btn btn-primary next-btn" onclick="goNext()">One last thing... ➜</button>
+  </div>
+
+  <script>
+    function goNext() {
+      window.location.href = "final.html";
+    }
+  </script>
+</body>
+</html>

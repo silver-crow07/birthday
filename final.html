@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Message For You 💖</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="final.css">
+</head>
+<body>
+
+  <div class="bg-overlay" style="background-image: url('images/magical_bg.png');"></div>
+
+  <div class="container">
+    <div class="envelope-wrapper">
+      <div class="envelope" onclick="openLetter()">
+        <div class="front">
+          <div class="seal">❤️</div>
+        </div>
+        <div class="back"></div>
+        <div class="letter" id="letter">
+          <div class="letter-content">
+            <h2 class="letter-title">Happy Birthday, Darshana</h2>
+            <p>
+            
+              I know I don't always say it, but you truly light up every room you walk into. <br>
+              There's something about you that just makes everything feel brighter and better.<br>
+              I hope today reminds you of how incredibly special you are — not just to me, 
+              but to everyone lucky enough to know you. <br>You deserve all the happiness in the world, and I mean that with my whole heart.<br> Wishing you the most beautiful day! 🌟
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn btn-secondary back-btn" onclick="goBack()">Back to Start ↺</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="final.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+.gif-container {
+  margin: 20px 0;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.gif {
+  width: 100%;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make a Wish! 🎂</title>
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="cake.css">
+</head>
+<body>
+
+  <div class="bg-overlay" style="background-image: url('images/magical_bg.png');"></div>
+
+  <div class="glass-card cake-card">
+    <h2 class="title" id="cakeTitle">Make a Wish</h2>
+    
+    <div class="cake-container">
+      <img src="images/cake.png" class="cake-img" id="cakeImg">
+      <div class="candle-flame" id="flame"></div>
+    </div>
+
+    <div class="btns">
+      <button id="blowBtn" class="btn btn-primary" onclick="blowCandles()">BLOW CANDLES 🕯️</button>
+      <button id="nextBtn" class="btn btn-secondary next-btn" onclick="goNext()">NEXT ➜</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="cake.js"></script>
+</body>
+</html>
